@@ -1,0 +1,68 @@
+body {
+  background-color: gray;
+}
+.coter {
+  max-width: 900px;
+  margin: 0px auto;
+}
+#header {
+  background-color: rgb(251, 249, 249);
+  border: solid 2px black;
+}
+#logo {
+  padding: 5px;
+  margin: left 5px;
+}
+nav.coter {
+  display: flex;
+  justify-content: space-between;
+  justify-items: center;
+}
+#mainmenu {
+  display: flex;
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
+}
+#mainmenu li a {
+  color: black;
+  display: block;
+  padding: 25px 20px;
+  text-decoration: none;
+}
+form {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+#fbody #fhead img {
+  width: 32%;
+}
+
+#fhead img {
+  border: solid 2px black;
+  margin: 6px;
+}
+div.mota {
+  display: flex;
+  list-style: none;
+  margin: 0px;
+}
+details.a {
+  margin-right: 200px;
+  margin-left: 20px;
+}
+#mytype {
+  text-align: center;
+  padding: 40px;
+  background-color: lightcyan;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+div {
+  text-align: center;
+  border: solid 2px black;
+}
+#sp li {
+  text-decoration: none;
+}

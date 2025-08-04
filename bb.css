@@ -1,0 +1,16 @@
+body {
+  background-color: orange;
+  font-size: 40px;
+}
+h1 {
+  text-align: center;
+}
+div#aa {
+  border: solid 2px black;
+  text-align: center;
+  display: block;
+  padding: 40px;
+  margin: 180px 500px;
+  background-color: rgb(241, 97, 78);
+  max-width: 400px;
+}
